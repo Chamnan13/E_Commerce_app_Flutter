@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1019296739048",
+    "project_id": "phone-store-e643c",
+    "storage_bucket": "phone-store-e643c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019296739048:android:99c060c7e28e0a6980e35d",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1019296739048-fdveodga9hd2unbmig07a9828lrnphq9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7bQB8JVw-5KBDiefu3jbQpXPpp-Imvrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1019296739048-fdveodga9hd2unbmig07a9828lrnphq9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
